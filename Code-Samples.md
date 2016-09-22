@@ -5,7 +5,7 @@ Serves static files
 
 Install: `npm install lasso`
 
-Use:
+Use (with babel):
 ```
 import lasso_middleware from 'lasso/middleware';
 app.use(lasso_middleware.serveStatic(__dirname + '/static'));
